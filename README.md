@@ -18,4 +18,7 @@ The authors of the above book and the author's affiliations do not answer to you
 
 
 ## ref
-### installation of jupyter notebook https://jupyter.org/install
+### installation of jupyter notebook https://jupyter.org/install  
+Yamanaka Research Group@TUAT
+https://github.com/Yamanaka-Lab-TUAT
+
